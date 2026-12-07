@@ -12,7 +12,7 @@ class FrontendController
  * @param [type] $session
  * @return void
  */
-    public function homeAction(&$session): void
+    public function homeAction(&$session, ?array $datas = null): void
     {
 
         $view = new View;

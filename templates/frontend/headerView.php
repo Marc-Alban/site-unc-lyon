@@ -45,7 +45,7 @@
         </header>
     </div>
     <section id="pageintro" class="hoc clear">
-        <img src="img/logogauche.png" alt="">
+        <img src="img/logogauche.png" alt="Logo UNC Ecully">
         <div>
             <p><span class="heading ">UNC ECULLY</span></p>
             <p><span class="heading  ">ET</span></p>
@@ -53,6 +53,6 @@
             <p><span class="sizeMoy">COMBATTANTS</span></p>
             <p> d'hier, d'aujourd'hui ... et de demain</p>
         </div>
-        <img src="img/logodroite.png" alt="">
+        <img src="img/logodroite.png" alt="Logo UNC Ecully">
     </section>
 </div>

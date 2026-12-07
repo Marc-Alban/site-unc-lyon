@@ -396,3 +396,61 @@ section {
 .inspace-80 {
     padding: 80px;
 }
+
+/* Polish
+--------------------------------------------------------------------------------------------------------------- */
+
+/* Etats focus visibles (accessibilite clavier) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.6);
+    outline-offset: 2px;
+}
+
+.error-page a:focus-visible,
+footer a:focus-visible {
+    outline-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Transitions et survol coherents */
+a,
+.btn {
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+nav#mainav ul a:hover,
+nav#mainav ul li.active > a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.btn:hover,
+.btn:focus {
+    opacity: 0.85;
+}
+
+/* Page 404 */
+.error-page {
+    padding: 80px 15px;
+    text-align: center;
+}
+
+.error-page .error-code {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 5.5rem;
+    line-height: 1;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+}
+
+.error-page h1 {
+    font-size: 1.6rem;
+}
+
+.error-page .btn {
+    display: inline-block;
+}

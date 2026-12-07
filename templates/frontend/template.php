@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link href="css/style.css" rel="stylesheet" type="text/css" media="all">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
     <meta name="description" content="UNC ECULLY ET SES ENVIRONS, COMBATTANTS d'hier, d'aujourd'hui ... et de demain ">
-    <title><?=$datas['title']?></title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/framework.css">
+    <link rel="shortcut icon" href="img/logogauche.png" type="image/x-icon">
+    <title><?=htmlspecialchars($datas['title'] ?? '', ENT_QUOTES, 'UTF-8')?></title>
+    <link href="css/framework.css" rel="stylesheet" type="text/css" media="all">
+    <link href="css/style.css" rel="stylesheet" type="text/css" media="all">
 </head>
 
 

@@ -4,21 +4,28 @@ namespace Unc\View;
 
 class View
 {
+    private string $templateDir;
+
+    public function __construct()
+    {
+        $this->templateDir = __DIR__ . '/../../templates/';
+    }
 
     private function getUrl(string $statement, string $namePage, ?array $datas)
     {
-        require_once '../templates/' . $statement . '/' . $namePage . '.php';
+        require $this->templateDir . $statement . '/' . $namePage . '.php';
     }
 
     private function getHeader(string $statement, ?array $datas)
     {
-        require_once '../templates/' . $statement . '/headerView.php';
+        require $this->templateDir . $statement . '/headerView.php';
     }
 
     private function getFooter(string $statement)
     {
-        if (file_exists('footerView.php')) {
-            require_once '../templates/' . $statement . '/footerView.php';
+        $footer = $this->templateDir . $statement . '/footerView.php';
+        if (file_exists($footer)) {
+            require $footer;
         }
     }
 
@@ -29,6 +36,6 @@ class View
         $this->getUrl($statement, $namePage, $datas);
         $this->getFooter($statement);
         $content = ob_get_clean();
-        require_once '../templates/' . $statement . '/template.php';
+        require $this->templateDir . $statement . '/template.php';
     }
 }
